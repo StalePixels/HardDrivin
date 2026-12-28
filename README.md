@@ -4,6 +4,18 @@ The 1989 driving simulator in its Domark version for the ZX Spectrum, enhanced f
 
 The program has nothing of the original in it. It reads the track, the models, the texts and the music from your own copy of the disk.
 
+<img src="docs/screenshots/1-start.png" width="256" height="192" alt="The start of the race: two cars ahead, and the gantry with the sign to the speed track and the stunt track"> <img src="docs/screenshots/2-loop.png" width="256" height="192" alt="The loop of the stunt track, straight ahead"> <img src="docs/screenshots/3-barn.png" width="256" height="192" alt="The barn at the junction, with a car on the road before it">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Hard Drivin' Enhancer](https://spun.nextbestnetwork.com/catalogue/ipi0qk). On a Next with SPUN:
+
+```
+.spun get ipi0qk
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/ipi0qk/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/hard_drivin](https://www.stalepixels.com/dev/spooge/hard_drivin/).
+
 ## What you need
 
 - A ZX Spectrum Next. 1 MB is enough.
