@@ -1,0 +1,26 @@
+{
+ "regions": [
+  {"name": "game", "page": 62, "first": "0x5DC0",
+   "pieces": [
+    {"file": 1, "offset": 7552, "length": 2432}, {"file": 1, "offset": 10240, "length": 4608},
+    {"file": 1, "offset": 15104, "length": 4608}, {"file": 1, "offset": 19968, "length": 4608},
+    {"file": 1, "offset": 24832, "length": 4608}, {"file": 1, "offset": 29696, "length": 4608},
+    {"file": 1, "offset": 34560, "length": 4608}, {"file": 1, "offset": 39424, "length": 4608},
+    {"file": 1, "offset": 44288, "length": 4608}, {"file": 1, "offset": 49152, "length": 2104}]}
+ ],
+ "groups": [
+  {"name": "hills", "region": "game", "page": 61, "pages": 1, "pictures": ["hills"]},
+  {"name": "panel", "region": "game", "page": 68, "pages": 3, "pictures": ["panel"]},
+  {"name": "map", "region": "game", "page": 71, "pages": 3, "pictures": ["map"]}
+ ],
+ "sets": [
+  {"name": "game", "first": 0, "count": 256}
+ ],
+ "pictures": [
+  {"id": "hills/hills", "region": "game", "address": "0x9800", "kind": "bitmap", "width_bytes": 32, "height": 32, "sets": ["game"]},
+  {"id": "panel/panel", "region": "game", "address": "0x8000", "kind": "screen", "width_bytes": 32, "height": 64, "sets": ["game"]},
+  {"id": "panel/wheel", "region": "game", "address": "0xF2CF", "kind": "bitmap", "width_bytes": 10, "height": 32, "sets": ["game"]},
+  {"id": "map/map", "region": "game", "address": "0x6022", "kind": "bitmap", "width_bytes": 32, "height": 72, "sets": ["game"]}
+ ],
+ "data": []
+}

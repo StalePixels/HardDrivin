@@ -1,0 +1,4 @@
+pages.c
+../ui/panel.c
+fade.c
+../../lib/gitinit2gameshit/src/palette/sp_pal_9bit_save.c
